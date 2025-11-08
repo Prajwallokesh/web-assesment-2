@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <form id="registrationForm">
+            <h2>CS Member Registration</h2>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="usn">USN:</label>
+            <input type="text" id="usn" name="usn" required>
+ <label for="branch">Branch:</label>
+            <input type="text" id="branch" name="branch" required>
+            <label for="sem">Semester/Year:</label>
+            <input type="text" id="sem" name="sem" required>
+
+            <label for="number">Phone Number:</label>
+            <input type="text" id="number" name="number" required>
+
+            <div class="gender-container">
+                <span class="gender-title">Gender:</span>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female" required>
+                    <label for="female">Female</label>
+                </div>
+            </div>
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" required></textarea>
+
+           
+
+            <label for="domain">Interested Domain:</label>
+            <select id="domain" name="domain" required>
+                <option value="" disabled selected>Select your domain</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="C">C</option>
+                <option value="Cloud Computing">Cloud Computing</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
